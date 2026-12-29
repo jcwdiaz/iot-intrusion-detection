@@ -2,7 +2,7 @@
 
 Can a neural network spot attacks on IoT devices from network traffic alone, and does a convolutional model do it better than a simpler one? This project trains both on the RT-IoT2022 dataset and compares them across 12 traffic classes.
 
-I built this for a graduate course project in the M.S. in Applied AI & IoT at Florida International University.
+I built this for CNT6150, Deep Learning, in the M.S. in Applied AI & IoT at Florida International University.
 
 ## Main results
 
