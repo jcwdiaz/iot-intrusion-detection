@@ -67,6 +67,8 @@ It also runs in Google Colab, where it was built. Scores may vary slightly betwe
 
 Python, TensorFlow/Keras, scikit-learn, Pandas, Matplotlib, Seaborn
 
+Built with AI assistance (Claude).
+
 ## Author
 
 Juan-Carlos Diaz | [LinkedIn](https://linkedin.com/in/jcwonder)
